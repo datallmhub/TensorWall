@@ -463,3 +463,42 @@ kill -9 <PID>
 - [Typer Docs](https://typer.tiangolo.com/)
 - [Next.js Docs](https://nextjs.org/docs)
 - [Playwright Docs](https://playwright.dev/)
+
+- Crée une illustration façon croquis dessiné à la main (hand-drawn sketch
+style, traits irréguliers, feutre), couleurs douces façon surligneur (jaune,
+bleu, orange, vert pastel, violet) sur fond blanc cassé uni. Style notes
+d'atelier, façon BD explicative, ton sympathique.
+
+INTERDIT : aucun paysage, aucun décor réaliste, aucune perspective. Tout est
+posé à plat sur le fond blanc.
+
+PERSONNAGE : Juliette, une jeune femme aux cheveux bruns attachés en queue de
+cheval, lunettes rondes, pull jaune moutarde. Dessine-la toujours de la même
+façon.
+
+STRUCTURE GÉNÉRALE : deux grands encadrés côte à côte. Chaque encadré porte
+une pastille ronde numérotée au feutre et un titre surligné au marqueur.
+
+=== ENCADRÉ 1 (à gauche) : "Société de Juliette, whitelistée" (surligné en vert) ===
+
+Pastille "1". Un grand cadre avec un petit pictogramme d'immeuble et un
+badge vert "société whitelistée". Dedans, trois personnages côte à côte :
+Juliette, un collègue barbu, une collègue aux cheveux courts. Sous chacun,
+une adresse e-mail manuscrite différente :
+  "juliette@…"
+  "compta@…"
+  "a.martin@…"
+Au-dessus de chacun, une grosse coche verte.
+Légende : "n'importe quel e-mail de la société : pas de code".
+
+=== ENCADRÉ 2 (à droite) : "Une autre société" (surligné en orange) ===
+
+Pastille "2". Un cadre plus petit, avec un autre pictogramme d'immeuble,
+sans badge. Dedans, un personnage qui reçoit une enveloppe "123 456".
+Légende : "pas whitelistée : code par e-mail".
+
+=== NOTE DE BAS DE PAGE ===
+
+Un post-it en bas à droite : "dans Keycloak, la société = un groupe".
+
+Format paysage 16:9, lisible, avec de l'espace blanc entre les deux encadrés.
