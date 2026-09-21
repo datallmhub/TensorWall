@@ -502,3 +502,33 @@ Légende : "pas whitelistée : code par e-mail".
 Un post-it en bas à droite : "dans Keycloak, la société = un groupe".
 
 Format paysage 16:9, lisible, avec de l'espace blanc entre les deux encadrés.
+
+Rôle : Agis comme un Consultant DevSecOps, Architecte Cloud et Expert en Gouvernance IT.
+
+Objectif : Rédige la documentation de cadrage pour un projet de transformation DevSecOps. Ce projet repose sur 4 piliers :
+
+Gouvernance et workflow Git.
+Usine logicielle DevSecOps (GitLab CI, SonarQube, Nexus).
+Monitoring et observabilité (Stack ELK).
+Intelligence Artificielle (GitLab Duo).
+Consigne de formatage stricte : Tu dois structurer ta réponse en générant l'arborescence de fichiers Markdown suivante (inspire-toi des meilleurs standards de documentation projet) :
+
+📁 docs/00-pilotage/
+
+Crée un fichier plan-demarrage.md qui liste les grandes phases de la mise en place de la CI/CD, de SonarQube, de Nexus et de la stack ELK.
+📁 docs/01-etat-des-lieux/
+
+Crée un fichier inventaire-outillage.md sous forme de matrice à remplir (pour auditer l'existant avant de déployer l'usine logicielle).
+📁 docs/03-architecture/
+
+Crée un fichier chaine-outillage-cicd.md avec un diagramme Mermaid décrivant le flux complet : du "Push" Git vers la CI/CD, le scan SonarQube, le stockage de l'artefact immuable dans Nexus, et l'envoi des logs vers Elasticsearch.
+Crée un fichier architecture-monitoring.md expliquant l'intégration de Logstash, Elasticsearch et 3 tableaux de bord critiques dans Kibana.
+📁 docs/04-standards/
+
+Crée un fichier workflow-git.md proposant un "Feature Branch workflow" simple.
+Crée un fichier charte-qualite-securite.md définissant les Quality Gates de SonarQube et les outils de scan de la CI/CD (SAST, Gitleaks).
+Crée un fichier guide-gitlab-duo.md (pour les développeurs) avec 3 cas d'usage concrets de l'IA au quotidien : explication de code complexe, génération de tests unitaires pour valider SonarQube, et résumé automatique des Merge Requests.
+📁 docs/05-exploitation/
+
+Crée un fichier activation-ia.md expliquant aux administrateurs comment vérifier que GitLab Duo Agentic Chat est bien activé au niveau du groupe et du profil utilisateur.
+Tonalité : Le ton doit être managérial, direct, et structurant. Rédige le contenu complet pour chacun de ces fichiers markdown en les séparant clairement.
