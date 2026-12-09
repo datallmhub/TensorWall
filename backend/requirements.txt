@@ -16,7 +16,7 @@ alembic>=1.13.0
 redis>=5.0.0
 
 # HTTP Client
-httpx>=0.26.0
+httpx>=0.29.0
 
 # Security
 cryptography>=42.0.0
