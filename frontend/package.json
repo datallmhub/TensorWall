@@ -14,7 +14,7 @@
     "lucide-react": "^0.309.0",
     "next": "^15.5.29",
     "react": "^18",
-    "react-dom": "^18",
+    "react-dom": "^19",
     "recharts": "^2.10.0",
     "tailwind-merge": "^2.2.0"
   },
@@ -22,7 +22,7 @@
     "@playwright/test": "^1.57.0",
     "@types/node": "^20",
     "@types/react": "^18",
-    "@types/react-dom": "^18",
+    "@types/react-dom": "^19",
     "autoprefixer": "^10.0.1",
     "eslint": "^8.57.1",
     "eslint-config-next": "^15.5.29",
